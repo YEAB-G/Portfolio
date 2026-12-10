@@ -15,8 +15,8 @@ const skills = [
 
 const AboutPage = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-[#241051] via-[#160531] to-[#050017] text-white py-16 px-6">
-      <div className="max-w-6xl mx-auto grid lg:grid-cols-[1.2fr,0.8fr] gap-10 items-start">
+    <div className="min-h-screen bg-gradient-to-b from-[#241051] via-[#160531] to-[#050017] text-white py-10 sm:py-16 px-4 sm:px-6">
+      <div className="max-w-6xl mx-auto grid lg:grid-cols-[1.2fr,0.8fr] gap-8 lg:gap-10 items-start">
         {/* Left – text */}
         <motion.div
           className="space-y-6"
@@ -32,7 +32,7 @@ const AboutPage = () => {
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl font-semibold">
+          <h1 className="text-2xl sm:text-4xl font-semibold leading-snug">
             Software Engineer &amp; Full-Stack Developer focused on{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-pink-400 to-orange-300">
               AI, LLMs &amp; NLP
@@ -106,7 +106,7 @@ const AboutPage = () => {
               <FileDown className="w-4 h-4" />
               Download CV
             </a>
-            <p className="text-xs sm:text-sm text-gray-400 max-w-xs">
+            <p className="text-xs sm:text-sm text-gray-400 sm:max-w-xs">
               Open to roles in Software Engineering, Full-Stack Development, AI
               Engineering, AI Training, LLM apps, and NLP.
             </p>

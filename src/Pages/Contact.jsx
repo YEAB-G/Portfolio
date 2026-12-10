@@ -42,8 +42,8 @@ const contactItems = [
 
 const ContactPage = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-[#241051] via-[#160531] to-[#050017] text-white pt-20 pb-12 px-6">
-      <div className="max-w-6xl mx-auto space-y-12">
+    <div className="min-h-screen bg-gradient-to-b from-[#241051] via-[#160531] to-[#050017] text-white pt-10 sm:pt-16 pb-12 px-4 sm:px-6">
+      <div className="max-w-6xl mx-auto space-y-8 sm:space-y-12">
         {/* Header */}
         <motion.div
           className="space-y-4"
@@ -85,17 +85,17 @@ const ContactPage = () => {
             >
               {/* Icon circle */}
               <div
-                className={`w-12 h-12 rounded-full flex items-center justify-center bg-gradient-to-br ${item.gradient} shadow-lg shadow-black/30`}
+                className={`w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-full flex items-center justify-center bg-gradient-to-br ${item.gradient} shadow-lg shadow-black/30`}
               >
                 <item.icon className="w-5 h-5 text-white" />
               </div>
 
               {/* Text */}
-              <div>
+              <div className="min-w-0 flex-1">
                 <p className="text-xs uppercase tracking-wide text-gray-400">
                   {item.label}
                 </p>
-                <p className="text-sm font-medium text-white underline decoration-gray-500 underline-offset-2 group-hover:text-purple-200">
+                <p className="text-sm font-medium text-white underline decoration-gray-500 underline-offset-2 group-hover:text-purple-200 break-all sm:break-words">
                   {item.value}
                 </p>
               </div>

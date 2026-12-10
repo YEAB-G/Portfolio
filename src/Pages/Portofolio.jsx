@@ -86,7 +86,7 @@ const ProjectCard = ({ project, index }) => {
       custom={index}
     >
       {/* Cover media (video or image) */}
-      <div className="relative h-40 sm:h-44 bg-black/40 flex items-center justify-center">
+      <div className="relative h-48 sm:h-52 bg-black/40 flex items-center justify-center">
         {project.video ? (
           <video
             src={project.video}
@@ -124,7 +124,7 @@ const ProjectCard = ({ project, index }) => {
       </div>
 
       {/* Content */}
-      <div className="p-5 sm:p-6 flex flex-col justify-between flex-1 gap-3">
+      <div className="p-4 sm:p-6 flex flex-col justify-between flex-1 gap-3">
         <div className="space-y-2">
           <h3 className="text-lg font-semibold">{project.title}</h3>
           <p className="text-sm text-gray-300">{project.description}</p>
@@ -176,7 +176,7 @@ const PortofolioPage = () => {
   return (
     <div
       id="projects"
-      className="min-h-screen bg-gradient-to-b from-[#241051] via-[#160531] to-[#050017] text-white pt-20 pb-12 px-6"
+      className="min-h-screen bg-gradient-to-b from-[#241051] via-[#160531] to-[#050017] text-white pt-10 sm:pt-16 pb-12 px-4 sm:px-6"
     >
       <div className="max-w-6xl mx-auto space-y-10">
         {/* Header */}

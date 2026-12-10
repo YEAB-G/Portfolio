@@ -206,7 +206,7 @@ const SkillsSection = () => {
           return (
             <motion.div
               key={category.title}
-              className="rounded-2xl bg-white/5 border border-white/10 p-6 space-y-4 hover:border-purple-400/40 transition-colors"
+              className="rounded-2xl bg-white/5 border border-white/10 p-4 sm:p-6 space-y-4 hover:border-purple-400/40 transition-colors"
               initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -230,7 +230,7 @@ const SkillsSection = () => {
                   return (
                     <span
                       key={skill.name}
-                      className="inline-flex items-center gap-2 text-xs sm:text-sm px-3 py-1.5 rounded-full bg-black/30 border border-white/10 text-gray-200 hover:border-purple-400/50 transition-colors"
+                      className="inline-flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full bg-black/30 border border-white/10 text-gray-200 hover:border-purple-400/50 transition-colors"
                     >
                       {showImg ? (
                         <img
