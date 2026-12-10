@@ -38,6 +38,7 @@ import {
 } from "lucide-react";
 
 const DEVICON = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons";
+const SIMPLE_ICON = "https://cdn.simpleicons.org";
 
 const SKILL_CATEGORIES = [
   {
@@ -129,38 +130,94 @@ const SKILL_CATEGORIES = [
     accent: "text-indigo-300",
     badgeBg: "bg-indigo-500/15 border-indigo-400/30",
     skills: [
-      { name: "Machine Learning", icon: Cpu },
-      { name: "Deep Learning", icon: Brain },
-      { name: "NLP", icon: MessageSquareCode },
-      { name: "LLMs", icon: Bot },
-      { name: "RAG", icon: Layers },
-      { name: "LangChain", icon: Link2 },
-      { name: "Embeddings", icon: Binary },
-      { name: "Semantic Search", icon: Search },
-      { name: "Fine-Tuning", icon: Sliders },
-      { name: "Vector Databases", icon: Database },
-      { name: "FAISS", icon: Search },
-      { name: "pgvector", icon: Database },
-      { name: "Ollama", icon: Bot },
-      { name: "llama.cpp", icon: Terminal },
-      { name: "Local LLM Inference", icon: HardDrive },
-      { name: "Prompt Engineering", icon: Wand2 },
-      { name: "RLHF", icon: Award },
-      { name: "LLM Evaluation", icon: CheckCircle2 },
-      { name: "AI Coding Agent Evaluation", icon: Code2 },
-      { name: "Code Evaluation", icon: FileSearch },
-      { name: "AI Data Annotation", icon: ListChecks },
-      { name: "Response Ranking", icon: Award },
-      { name: "Rubric-Based Assessment", icon: ListChecks },
-      { name: "Factuality & Safety Evaluation", icon: ShieldCheck },
-      { name: "Instruction Following", icon: CheckCircle2 },
-      { name: "Pandas", icon: Table },
+      { name: "Machine Learning", icon: Cpu, color: "text-cyan-300" },
+      { name: "Deep Learning", icon: Brain, color: "text-purple-300" },
+      { name: "NLP", icon: MessageSquareCode, color: "text-pink-300" },
+      { name: "LLMs", icon: Bot, color: "text-violet-300" },
+      { name: "RAG", icon: Layers, color: "text-emerald-300" },
+      {
+        name: "LangChain",
+        iconSrc: `${SIMPLE_ICON}/langchain/34D399`,
+        icon: Link2,
+        color: "text-emerald-300",
+      },
+      { name: "Embeddings", icon: Binary, color: "text-sky-300" },
+      { name: "Semantic Search", icon: Search, color: "text-blue-300" },
+      {
+        name: "Fine-Tuning",
+        iconSrc: `${SIMPLE_ICON}/huggingface/FFD21E`,
+        icon: Sliders,
+        color: "text-amber-300",
+      },
+      { name: "Vector Databases", icon: Database, color: "text-teal-300" },
+      {
+        name: "FAISS",
+        iconSrc: `${SIMPLE_ICON}/meta/60A5FA`,
+        icon: Search,
+        color: "text-blue-300",
+      },
+      {
+        name: "pgvector",
+        iconSrc: `${DEVICON}/postgresql/postgresql-original.svg`,
+        icon: Database,
+        color: "text-sky-300",
+      },
+      {
+        name: "Ollama",
+        iconSrc: `${SIMPLE_ICON}/ollama/FFFFFF`,
+        icon: Bot,
+        color: "text-gray-100",
+      },
+      {
+        name: "llama.cpp",
+        iconSrc: `${SIMPLE_ICON}/cplusplus/659AD2`,
+        icon: Terminal,
+        color: "text-blue-300",
+      },
+      { name: "Local LLM Inference", icon: HardDrive, color: "text-orange-300" },
+      { name: "Prompt Engineering", icon: Wand2, color: "text-fuchsia-300" },
+      { name: "RLHF", icon: Award, color: "text-yellow-300" },
+      { name: "LLM Evaluation", icon: CheckCircle2, color: "text-green-300" },
+      {
+        name: "AI Coding Agent Evaluation",
+        icon: Code2,
+        color: "text-indigo-300",
+      },
+      { name: "Code Evaluation", icon: FileSearch, color: "text-cyan-300" },
+      { name: "AI Data Annotation", icon: ListChecks, color: "text-pink-300" },
+      { name: "Response Ranking", icon: Award, color: "text-amber-300" },
+      {
+        name: "Rubric-Based Assessment",
+        icon: ListChecks,
+        color: "text-violet-300",
+      },
+      {
+        name: "Factuality & Safety Evaluation",
+        icon: ShieldCheck,
+        color: "text-emerald-300",
+      },
+      {
+        name: "Instruction Following",
+        icon: CheckCircle2,
+        color: "text-teal-300",
+      },
+      {
+        name: "Pandas",
+        iconSrc: `${SIMPLE_ICON}/pandas/A78BFA`,
+        icon: Table,
+        color: "text-purple-300",
+      },
       {
         name: "NumPy",
         iconSrc: `${DEVICON}/numpy/numpy-original.svg`,
         icon: BarChart3,
+        color: "text-sky-300",
       },
-      { name: "Data Processing & Analysis", icon: BarChart3 },
+      {
+        name: "Data Processing & Analysis",
+        icon: BarChart3,
+        color: "text-orange-300",
+      },
     ],
   },
 ];
@@ -242,7 +299,7 @@ const SkillsSection = () => {
                         />
                       ) : (
                         <FallbackIcon
-                          className={`w-4 h-4 shrink-0 ${category.accent}`}
+                          className={`w-4 h-4 shrink-0 ${skill.color || category.accent}`}
                         />
                       )}
                       <span>{skill.name}</span>
