@@ -14,6 +14,7 @@ const WORDS = [
   "Software Engineer",
   "Full-Stack Developer",
   "AI Engineer",
+  "AI Trainer",
   "LLM & NLP Engineer",
   "Generative AI",
   "Prompt Engineer",
@@ -85,10 +86,10 @@ const Home = () => {
 
           {/* Summary */}
           <p className="text-sm sm:text-base text-gray-300 max-w-xl">
-            Software Engineer, Full-Stack Developer, and AI Engineer with over
-            four years of experience building full-stack and LLM-powered
-            applications using React, Next.js, Python, FastAPI, and PostgreSQL.
-            Skilled in LLMs, RAG, NLP, and semantic search.
+            Software Engineer, Full-Stack Developer, AI Engineer, and AI Trainer
+            with over four years of experience building full-stack and
+            LLM-powered applications using React, Next.js, Python, FastAPI, and
+            PostgreSQL. Skilled in LLMs, RAG, NLP, and semantic search.
           </p>
 
           {/* Buttons */}

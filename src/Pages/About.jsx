@@ -42,8 +42,9 @@ const AboutPage = () => {
           <p className="text-gray-300 text-sm sm:text-base leading-relaxed">
             I&apos;m <span className="font-semibold">Yeabsira Girma</span>, a{" "}
             <span className="font-semibold">Software Engineer</span>,{" "}
-            <span className="font-semibold">Full-Stack Developer</span>, and{" "}
-            <span className="font-semibold">AI Engineer</span> with over four
+            <span className="font-semibold">Full-Stack Developer</span>,{" "}
+            <span className="font-semibold">AI Engineer</span>, and{" "}
+            <span className="font-semibold">AI Trainer</span> with over four
             years of experience building full-stack web applications and
             LLM-powered systems using React, Next.js, Python, FastAPI, Django,
             Node.js, and PostgreSQL. I enjoy working with large language models,
@@ -56,8 +57,9 @@ const AboutPage = () => {
             My journey includes full-stack product development at{" "}
             <span className="font-medium">DeepAxis</span>, founding{" "}
             <span className="font-medium">Hello Farmer</span> (incubated at the
-            Ethiopian Artificial Intelligence Institute), and AI/code evaluation
-            at <span className="font-medium">Revelo</span> and{" "}
+            Ethiopian Artificial Intelligence Institute), and working as an{" "}
+            <span className="font-medium">AI Trainer</span> and code/LLM
+            evaluator at <span className="font-medium">Revelo</span> and{" "}
             <span className="font-medium">Turing</span>, alongside structured
             training at <span className="font-medium">10 Academy</span>. I also
             hold cloud certifications in{" "}
@@ -106,7 +108,7 @@ const AboutPage = () => {
             </a>
             <p className="text-xs sm:text-sm text-gray-400 max-w-xs">
               Open to roles in Software Engineering, Full-Stack Development, AI
-              Engineering, LLM apps, and NLP.
+              Engineering, AI Training, LLM apps, and NLP.
             </p>
           </div>
         </motion.div>
