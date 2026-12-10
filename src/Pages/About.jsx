@@ -33,29 +33,36 @@ const AboutPage = () => {
           </div>
 
           <h1 className="text-3xl sm:text-4xl font-semibold">
-            AI Engineer focused on{" "}
+            Software Engineer &amp; Full-Stack Developer focused on{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-pink-400 to-orange-300">
-              LLMs, NLP &amp; Generative AI
+              AI, LLMs &amp; NLP
             </span>
           </h1>
 
           <p className="text-gray-300 text-sm sm:text-base leading-relaxed">
-            I&apos;m <span className="font-semibold">Yeabsira Girma</span>, an
-            AI-focused engineer who enjoys working with large language models,
-            RAG systems, and NLP on real-world data. I like building things that
-            are both technically interesting and actually useful — such as PDF
-            chatbots, AI email stylers, prompt experimentation tools, and
-            analytics dashboards.
+            I&apos;m <span className="font-semibold">Yeabsira Girma</span>, a{" "}
+            <span className="font-semibold">Software Engineer</span>,{" "}
+            <span className="font-semibold">Full-Stack Developer</span>, and{" "}
+            <span className="font-semibold">AI Engineer</span> with over four
+            years of experience building full-stack web applications and
+            LLM-powered systems using React, Next.js, Python, FastAPI, Django,
+            Node.js, and PostgreSQL. I enjoy working with large language models,
+            RAG systems, and NLP on real-world data to build practical tools
+            such as PDF chatbots, conversational AI platforms, semantic search
+            engines, and analytics dashboards.
           </p>
 
           <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
-            My journey includes hands-on projects and structured learning:
-            working on LLM apps, review analytics, and data stories while
-            participating in programs like <span className="font-medium">10 Academy</span>. I also have
-            foundational certifications and experience with cloud platforms like{" "}
-            <span className="font-medium">Microsoft Azure</span> and{" "}
-            <span className="font-medium">AWS</span>, plus some MERN experience
-            to tie the backend and frontend together.
+            My journey includes full-stack product development at{" "}
+            <span className="font-medium">DeepAxis</span>, founding{" "}
+            <span className="font-medium">Hello Farmer</span> (incubated at the
+            Ethiopian Artificial Intelligence Institute), and AI/code evaluation
+            at <span className="font-medium">Revelo</span> and{" "}
+            <span className="font-medium">Turing</span>, alongside structured
+            training at <span className="font-medium">10 Academy</span>. I also
+            hold cloud certifications in{" "}
+            <span className="font-medium">Microsoft Azure (AZ-900)</span> and{" "}
+            <span className="font-medium">AWS</span>.
           </p>
 
           {/* Highlight cards */}
@@ -98,8 +105,8 @@ const AboutPage = () => {
               Download CV
             </a>
             <p className="text-xs sm:text-sm text-gray-400 max-w-xs">
-              Open to roles in AI Engineering, LLM apps, NLP, prompt
-              engineering, and related areas.
+              Open to roles in Software Engineering, Full-Stack Development, AI
+              Engineering, LLM apps, and NLP.
             </p>
           </div>
         </motion.div>

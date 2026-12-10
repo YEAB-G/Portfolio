@@ -11,9 +11,11 @@ import {
 } from "lucide-react";
 
 const WORDS = [
+  "Software Engineer",
+  "Full-Stack Developer",
   "AI Engineer",
   "LLM & NLP Engineer",
-  "Generative AI ",
+  "Generative AI",
   "Prompt Engineer",
 ];
 
@@ -56,7 +58,7 @@ const Home = () => {
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15">
             <Sparkles className="w-4 h-4 text-yellow-300" />
             <span className="text-xs text-gray-200 tracking-[0.22em] uppercase">
-              Yeabsira AI • LLM • NLP
+              Software • Full-Stack • AI • LLM
             </span>
           </div>
 
@@ -83,10 +85,10 @@ const Home = () => {
 
           {/* Summary */}
           <p className="text-sm sm:text-base text-gray-300 max-w-xl">
-            AI-focused engineer working with LLMs, RAG, NLP, and prompt
-            engineering. I turn messy text, PDFs, and data into clear, useful
-            tools – like chatbots, email stylers, prompt playgrounds, and
-            analytics dashboards.
+            Software Engineer, Full-Stack Developer, and AI Engineer with over
+            four years of experience building full-stack and LLM-powered
+            applications using React, Next.js, Python, FastAPI, and PostgreSQL.
+            Skilled in LLMs, RAG, NLP, and semantic search.
           </p>
 
           {/* Buttons */}

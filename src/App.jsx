@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import Navbar from "./components/Navbar";
 import Home from "./Pages/Home";
 import AboutPage from "./Pages/About";
+import SkillsPage from "./Pages/Skills";
 import PortofolioPage from "./Pages/Portofolio";
 import ContactPage from "./Pages/Contact";
 
@@ -35,6 +36,7 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<AboutPage />} />
+            <Route path="/skills" element={<SkillsPage />} />
             <Route path="/portofolio" element={<PortofolioPage />} />
             <Route path="/contact" element={<ContactPage />} />
             <Route

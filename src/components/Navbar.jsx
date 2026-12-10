@@ -9,6 +9,7 @@ const Navbar = () => {
   const navItems = [
     { label: "Home", route: "/" },
     { label: "About", route: "/about" },
+    { label: "Skills", route: "/skills" },
     { label: "Projects", route: "/portofolio" },
     { label: "Contact", route: "/contact" },
   ];
