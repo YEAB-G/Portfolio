@@ -47,6 +47,15 @@ const aiProjects = [
 
 const webProjects = [
   {
+    title: "Coffee House UI",
+    role: "Frontend · UI Design",
+    description:
+      "A modern coffee house web interface featuring an interactive menu showcase, smooth layout, and responsive design.",
+    tags: ["UI Design", "Frontend", "Responsive"],
+    link: "https://melodious-zuccutto-05b208.netlify.app/",
+    video: "/projects/coffee-house-ui.mp4",
+  },
+  {
     title: "Full-stack MERN Application",
     role: "MERN · Auth · API Design",
     description:
@@ -76,9 +85,24 @@ const ProjectCard = ({ project, index }) => {
       variants={cardVariants}
       custom={index}
     >
-      {/* Image */}
+      {/* Cover media (video or image) */}
       <div className="relative h-40 sm:h-44 bg-black/40 flex items-center justify-center">
-        {project.image ? (
+        {project.video ? (
+          <video
+            src={project.video}
+            autoPlay
+            loop
+            muted
+            playsInline
+            className="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity"
+            onError={(e) => {
+              e.currentTarget.style.display = "none";
+              const fallback =
+                e.currentTarget.parentElement?.querySelector(".image-fallback");
+              if (fallback) fallback.style.display = "flex";
+            }}
+          />
+        ) : project.image ? (
           <img
             src={project.image}
             alt={project.title}
@@ -185,10 +209,10 @@ const PortofolioPage = () => {
           </div>
         </section>
 
-        {/* MERN Project */}
+        {/* Web & UI Projects */}
         <section className="space-y-4">
           <h2 className="text-xl sm:text-2xl font-semibold">
-            Web (MERN) Highlight
+            Web &amp; UI Projects
           </h2>
           <div className="grid gap-5 sm:grid-cols-2">
             {webProjects.map((project, index) => (
